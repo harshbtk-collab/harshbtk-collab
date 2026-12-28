@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Harsh Bijutkar
 
-<!--
-**harshbtk-collab/harshbtk-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a finance graduate from the University at Buffalo (Master of Quantitative Finance, GPA 3.9/4.0), looking for financial analyst and FP&A roles.
 
-Here are some ideas to get you started:
+**Experience:** Financial Analyst at Pacific Tools Pvt. Ltd., a pharmaceutical tooling manufacturer in Mumbai
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Skills:** Financial modeling, variance analysis, DCF valuation, credit analysis
+
+**Tools:** Excel, Power BI, Python, R, SQL (basic)
+
+**Projects:** UPS credit analysis, Moog loan pricing, NVIDIA equity valuation, MSFT options strategy backtest
+
+**LinkedIn:** https://www.linkedin.com/in/harsh-bijutkar-096673372/
