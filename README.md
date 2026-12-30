@@ -2,7 +2,7 @@
 
 I'm a finance graduate from the University at Buffalo (Master of Quantitative Finance, GPA 3.9/4.0)
 
-**Experience:** Financial Analyst at Pacific Tools Pvt. Ltd., a pharmaceutical tooling manufacturer in Mumbai
+**Experience:** Financial Analyst at Pacific Tools Pvt. Ltd., a pharmaceutical tooling manufacturer in Mumbai with 300+ employees.
 
 **Skills:** Financial modeling, variance analysis, DCF valuation, credit analysis
 
